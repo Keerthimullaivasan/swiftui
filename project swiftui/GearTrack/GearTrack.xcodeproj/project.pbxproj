@@ -1,0 +1,498 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A74D3F0F546C24E1AD1BFE96 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8D7172619DB15AD08404D409 /* Assets.xcassets */; };
+		08AE4FB8B1EB02DE8DE127DC /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6D67E9A2F09AFBF1DADBE7 /* AppState.swift */; };
+		04D29B480B46C1F5EEAD554F /* GearTrackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B8643E5E194A83573166ADC /* GearTrackApp.swift */; };
+		0E5EB6FFEADB7949C5EA6048 /* GearCondition.swift in Sources */ = {isa = PBXBuildFile; fileRef = A22206C4564BA24D1BEA68AF /* GearCondition.swift */; };
+		5FE7EB2F5DE5A969C473194E /* LockerLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA9C56345C9170AE0DB378C7 /* LockerLocation.swift */; };
+		6ADA785FE87637A218C48F06 /* SportCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F94B4213E9748C838D60A8B /* SportCategory.swift */; };
+		1536A74AD4BA21CEEC5E3C37 /* SportsGear.swift in Sources */ = {isa = PBXBuildFile; fileRef = B90C38FE120D69CB0A7D0546 /* SportsGear.swift */; };
+		6C17DC9063CDEF412F648BA8 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD2387483D7161BFD94D9178 /* User.swift */; };
+		5F4C84E43AFA900D7B5D8D3A /* BiometricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA90556D190F1935CD85F82D /* BiometricService.swift */; };
+		05288B1034113031DD5F6198 /* GearManagementService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFB67FA4A62D837FAE0D7041 /* GearManagementService.swift */; };
+		0969C43CD1FF2A38985ABE4D /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5966EE85A53DA6139E964C4A /* StorageService.swift */; };
+		88E1F919B658DCFC3A269F0B /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00FE42BF84E9185E5D3FFE8B /* AppColors.swift */; };
+		0A8CAE7EE3CED870A5A9E1C8 /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58C9B0F95B0795022CD60C0B /* AppConstants.swift */; };
+		C2FCF58455F03A9A65277428 /* DateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DDCC435E21D2512F84EA1C8 /* DateExtensions.swift */; };
+		FD815EF8E0D58DADC680A97D /* AuthenticationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE559D1D22F09C39FC215014 /* AuthenticationViewModel.swift */; };
+		CB5DA622B07A95842841E50E /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAC6CF1F72EC8295D30BFC0 /* DashboardViewModel.swift */; };
+		CB92BF3E63298054581283B6 /* GearViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 307C359271F77AA27E0557C5 /* GearViewModel.swift */; };
+		5C0521BFE8F5DA72C5AFFEDD /* LockerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05D697ACDAF7AFA820394C0D /* LockerViewModel.swift */; };
+		2A2F49E63BF964710F8C2382 /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B48AFC3E8BC7065ABB1E733 /* SearchViewModel.swift */; };
+		5BFB398CFB132D931BC1290E /* BiometricLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21F282B02154CE16470194B0 /* BiometricLoginView.swift */; };
+		50E25955F4AC83A5B505474C /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4269DFBF71EE0255A1B866CC /* LoginView.swift */; };
+		0529195B0B50AE0D265F79B4 /* BottomNavigationBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3191C22DEE416930F4537AD5 /* BottomNavigationBar.swift */; };
+		D65F48E021AA677995870329 /* ConditionBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64658331E4627E42FE76EE3B /* ConditionBadge.swift */; };
+		22D6400AC3D05386ADE55019 /* CustomButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AFE69EC66D082810D5CF2A5 /* CustomButton.swift */; };
+		5CA77A583500C919245BE44D /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F150D9297A6262CD46CD3B3 /* CustomTextField.swift */; };
+		972164C11B3A8AAE843993E4 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58191ACE0CB7A2894F47C4F0 /* EmptyStateView.swift */; };
+		A6B55F21ED2D8656075D4B7F /* GearCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46E879A698FF9A3DBE9E5E6E /* GearCard.swift */; };
+		1E8057E4363F63F9D5F42C36 /* GearFormContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE890EE5DF415C853609B98B /* GearFormContent.swift */; };
+		CA6781DB0966042B595272B9 /* GearThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD488DC79992A7D0670DC7E2 /* GearThumbnailView.swift */; };
+		548B81200ECCEB15AA185172 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBAC451C4E6314F4A1BF9F5F /* MainTabView.swift */; };
+		DDD30F5D82F4CB722A44E15A /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C458ADF9030029CBB6F530D8 /* DashboardView.swift */; };
+		36AB5BDF48D7D9FE0C48EF94 /* GearStatisticsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F780AB2A93D0F80D20DA0B6 /* GearStatisticsCard.swift */; };
+		3112573F02628A7306056167 /* MaintenanceSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E63B79AD90EBDDCC98775F5 /* MaintenanceSummaryView.swift */; };
+		A7C7420658A5898B32AC646D /* RecentGearView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE81004F8B825FC69ACFC9D0 /* RecentGearView.swift */; };
+		2A453CFB27AFCCDBAA9C718C /* AddGearView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50358B8B7E2B6323E3D5E8C /* AddGearView.swift */; };
+		72C8706E4D963D9E416A4B73 /* EditGearView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F944E69FC618583888C249 /* EditGearView.swift */; };
+		1F6A0509C3D360D1D011EECF /* GearDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C8670807B6A13016B2370DA /* GearDetailView.swift */; };
+		71A415D53E8341A669F68CA2 /* GearListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 329905ABFC7642D0912052F5 /* GearListView.swift */; };
+		14103CED7AC72668A073F7F2 /* GearRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F0D2507840C35B53988E19A /* GearRowView.swift */; };
+		9EF50A6A7617E28699E7E233 /* LockerDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10A2EB9C3C976323832FF01 /* LockerDetailView.swift */; };
+		96EE18B25C8E9CB80FFC8775 /* LockerListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2139DD603A202A18C0A5122 /* LockerListView.swift */; };
+		9037A97AE1716EE8F72CE4EA /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3E0C670748E08D42891C134 /* ProfileView.swift */; };
+		773A78D477A6F3DBD5541976 /* SearchFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EEF0AE3E71B359B256DD723 /* SearchFilterView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		GT0000000000000000000004 /* GearTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GearTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D7172619DB15AD08404D409 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		12F1C9823B7D241C34392D7F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3CD2E0AF1E1AD0B3EDCC6B23 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		CA6D67E9A2F09AFBF1DADBE7 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppState.swift"; sourceTree = "<group>"; };
+		4B8643E5E194A83573166ADC /* GearTrackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearTrackApp.swift"; sourceTree = "<group>"; };
+		A22206C4564BA24D1BEA68AF /* GearCondition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearCondition.swift"; sourceTree = "<group>"; };
+		CA9C56345C9170AE0DB378C7 /* LockerLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LockerLocation.swift"; sourceTree = "<group>"; };
+		2F94B4213E9748C838D60A8B /* SportCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SportCategory.swift"; sourceTree = "<group>"; };
+		B90C38FE120D69CB0A7D0546 /* SportsGear.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SportsGear.swift"; sourceTree = "<group>"; };
+		DD2387483D7161BFD94D9178 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "User.swift"; sourceTree = "<group>"; };
+		CA90556D190F1935CD85F82D /* BiometricService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BiometricService.swift"; sourceTree = "<group>"; };
+		DFB67FA4A62D837FAE0D7041 /* GearManagementService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearManagementService.swift"; sourceTree = "<group>"; };
+		5966EE85A53DA6139E964C4A /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StorageService.swift"; sourceTree = "<group>"; };
+		00FE42BF84E9185E5D3FFE8B /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppColors.swift"; sourceTree = "<group>"; };
+		58C9B0F95B0795022CD60C0B /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppConstants.swift"; sourceTree = "<group>"; };
+		0DDCC435E21D2512F84EA1C8 /* DateExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateExtensions.swift"; sourceTree = "<group>"; };
+		EE559D1D22F09C39FC215014 /* AuthenticationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthenticationViewModel.swift"; sourceTree = "<group>"; };
+		8EAC6CF1F72EC8295D30BFC0 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DashboardViewModel.swift"; sourceTree = "<group>"; };
+		307C359271F77AA27E0557C5 /* GearViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearViewModel.swift"; sourceTree = "<group>"; };
+		05D697ACDAF7AFA820394C0D /* LockerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LockerViewModel.swift"; sourceTree = "<group>"; };
+		7B48AFC3E8BC7065ABB1E733 /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SearchViewModel.swift"; sourceTree = "<group>"; };
+		21F282B02154CE16470194B0 /* BiometricLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BiometricLoginView.swift"; sourceTree = "<group>"; };
+		4269DFBF71EE0255A1B866CC /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LoginView.swift"; sourceTree = "<group>"; };
+		3191C22DEE416930F4537AD5 /* BottomNavigationBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BottomNavigationBar.swift"; sourceTree = "<group>"; };
+		64658331E4627E42FE76EE3B /* ConditionBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConditionBadge.swift"; sourceTree = "<group>"; };
+		6AFE69EC66D082810D5CF2A5 /* CustomButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CustomButton.swift"; sourceTree = "<group>"; };
+		2F150D9297A6262CD46CD3B3 /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CustomTextField.swift"; sourceTree = "<group>"; };
+		58191ACE0CB7A2894F47C4F0 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EmptyStateView.swift"; sourceTree = "<group>"; };
+		46E879A698FF9A3DBE9E5E6E /* GearCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearCard.swift"; sourceTree = "<group>"; };
+		AE890EE5DF415C853609B98B /* GearFormContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearFormContent.swift"; sourceTree = "<group>"; };
+		FD488DC79992A7D0670DC7E2 /* GearThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearThumbnailView.swift"; sourceTree = "<group>"; };
+		FBAC451C4E6314F4A1BF9F5F /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainTabView.swift"; sourceTree = "<group>"; };
+		C458ADF9030029CBB6F530D8 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DashboardView.swift"; sourceTree = "<group>"; };
+		8F780AB2A93D0F80D20DA0B6 /* GearStatisticsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearStatisticsCard.swift"; sourceTree = "<group>"; };
+		7E63B79AD90EBDDCC98775F5 /* MaintenanceSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MaintenanceSummaryView.swift"; sourceTree = "<group>"; };
+		FE81004F8B825FC69ACFC9D0 /* RecentGearView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RecentGearView.swift"; sourceTree = "<group>"; };
+		A50358B8B7E2B6323E3D5E8C /* AddGearView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AddGearView.swift"; sourceTree = "<group>"; };
+		C3F944E69FC618583888C249 /* EditGearView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EditGearView.swift"; sourceTree = "<group>"; };
+		7C8670807B6A13016B2370DA /* GearDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearDetailView.swift"; sourceTree = "<group>"; };
+		329905ABFC7642D0912052F5 /* GearListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearListView.swift"; sourceTree = "<group>"; };
+		6F0D2507840C35B53988E19A /* GearRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GearRowView.swift"; sourceTree = "<group>"; };
+		A10A2EB9C3C976323832FF01 /* LockerDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LockerDetailView.swift"; sourceTree = "<group>"; };
+		C2139DD603A202A18C0A5122 /* LockerListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LockerListView.swift"; sourceTree = "<group>"; };
+		C3E0C670748E08D42891C134 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProfileView.swift"; sourceTree = "<group>"; };
+		7EEF0AE3E71B359B256DD723 /* SearchFilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SearchFilterView.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		GT0000000000000000000012 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D1D0524B025E57AFFF263442 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CA6D67E9A2F09AFBF1DADBE7 /* AppState.swift */,
+				4B8643E5E194A83573166ADC /* GearTrackApp.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		A1C86A29E589D48EC70B6A32 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A22206C4564BA24D1BEA68AF /* GearCondition.swift */,
+				CA9C56345C9170AE0DB378C7 /* LockerLocation.swift */,
+				2F94B4213E9748C838D60A8B /* SportCategory.swift */,
+				B90C38FE120D69CB0A7D0546 /* SportsGear.swift */,
+				DD2387483D7161BFD94D9178 /* User.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		887A6F90336FF23D95C3914B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8D7172619DB15AD08404D409 /* Assets.xcassets */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		609874F33224C0C09F1FEE42 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CA90556D190F1935CD85F82D /* BiometricService.swift */,
+				DFB67FA4A62D837FAE0D7041 /* GearManagementService.swift */,
+				5966EE85A53DA6139E964C4A /* StorageService.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		9021D2FAC036FC5D483E9E11 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				00FE42BF84E9185E5D3FFE8B /* AppColors.swift */,
+				58C9B0F95B0795022CD60C0B /* AppConstants.swift */,
+				0DDCC435E21D2512F84EA1C8 /* DateExtensions.swift */,
+			);
+			path = "Utilities";
+			sourceTree = "<group>";
+		};
+		8C82CBDAB62AC804C92AACD0 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				EE559D1D22F09C39FC215014 /* AuthenticationViewModel.swift */,
+				8EAC6CF1F72EC8295D30BFC0 /* DashboardViewModel.swift */,
+				307C359271F77AA27E0557C5 /* GearViewModel.swift */,
+				05D697ACDAF7AFA820394C0D /* LockerViewModel.swift */,
+				7B48AFC3E8BC7065ABB1E733 /* SearchViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		0156D585440A1157FF5CD468 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				21F282B02154CE16470194B0 /* BiometricLoginView.swift */,
+				4269DFBF71EE0255A1B866CC /* LoginView.swift */,
+			);
+			path = "Authentication";
+			sourceTree = "<group>";
+		};
+		950A2D373B2809B658DC7F2E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3191C22DEE416930F4537AD5 /* BottomNavigationBar.swift */,
+				64658331E4627E42FE76EE3B /* ConditionBadge.swift */,
+				6AFE69EC66D082810D5CF2A5 /* CustomButton.swift */,
+				2F150D9297A6262CD46CD3B3 /* CustomTextField.swift */,
+				58191ACE0CB7A2894F47C4F0 /* EmptyStateView.swift */,
+				46E879A698FF9A3DBE9E5E6E /* GearCard.swift */,
+				AE890EE5DF415C853609B98B /* GearFormContent.swift */,
+				FD488DC79992A7D0670DC7E2 /* GearThumbnailView.swift */,
+				FBAC451C4E6314F4A1BF9F5F /* MainTabView.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		C80C5BE2949281365508C536 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				C458ADF9030029CBB6F530D8 /* DashboardView.swift */,
+				8F780AB2A93D0F80D20DA0B6 /* GearStatisticsCard.swift */,
+				7E63B79AD90EBDDCC98775F5 /* MaintenanceSummaryView.swift */,
+				FE81004F8B825FC69ACFC9D0 /* RecentGearView.swift */,
+			);
+			path = "Dashboard";
+			sourceTree = "<group>";
+		};
+		8BF00E5233E9C03DA2964368 /* Gear */ = {
+			isa = PBXGroup;
+			children = (
+				A50358B8B7E2B6323E3D5E8C /* AddGearView.swift */,
+				C3F944E69FC618583888C249 /* EditGearView.swift */,
+				7C8670807B6A13016B2370DA /* GearDetailView.swift */,
+				329905ABFC7642D0912052F5 /* GearListView.swift */,
+				6F0D2507840C35B53988E19A /* GearRowView.swift */,
+			);
+			path = "Gear";
+			sourceTree = "<group>";
+		};
+		903B2CE2162148B0DCD22C6C /* Locker */ = {
+			isa = PBXGroup;
+			children = (
+				A10A2EB9C3C976323832FF01 /* LockerDetailView.swift */,
+				C2139DD603A202A18C0A5122 /* LockerListView.swift */,
+			);
+			path = "Locker";
+			sourceTree = "<group>";
+		};
+		2FAEDE3E851F017B809CB742 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				C3E0C670748E08D42891C134 /* ProfileView.swift */,
+			);
+			path = "Profile";
+			sourceTree = "<group>";
+		};
+		7939E1534333596F80F1CC74 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				7EEF0AE3E71B359B256DD723 /* SearchFilterView.swift */,
+			);
+			path = "Search";
+			sourceTree = "<group>";
+		};
+		38DF21AEF4612506D6BE5CBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0156D585440A1157FF5CD468 /* Authentication */,
+				950A2D373B2809B658DC7F2E /* Components */,
+				C80C5BE2949281365508C536 /* Dashboard */,
+				8BF00E5233E9C03DA2964368 /* Gear */,
+				903B2CE2162148B0DCD22C6C /* Locker */,
+				2FAEDE3E851F017B809CB742 /* Profile */,
+				7939E1534333596F80F1CC74 /* Search */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		GT0000000000000000000002 /* GearTrack */ = {
+			isa = PBXGroup;
+			children = (
+				D1D0524B025E57AFFF263442 /* App */,
+				A1C86A29E589D48EC70B6A32 /* Models */,
+				887A6F90336FF23D95C3914B /* Resources */,
+				609874F33224C0C09F1FEE42 /* Services */,
+				9021D2FAC036FC5D483E9E11 /* Utilities */,
+				8C82CBDAB62AC804C92AACD0 /* ViewModels */,
+				38DF21AEF4612506D6BE5CBE /* Views */,
+				12F1C9823B7D241C34392D7F /* Info.plist */,
+				3CD2E0AF1E1AD0B3EDCC6B23 /* README.md */,
+				GT0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GT0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				GT0000000000000000000004 /* GearTrack.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		GT0000000000000000000010 /* GearTrack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = GT0000000000000000000021 /* Build configuration list for PBXNativeTarget "GearTrack" */;
+			buildPhases = (
+				GT0000000000000000000011 /* Sources */,
+				GT0000000000000000000012 /* Frameworks */,
+				GT0000000000000000000013 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GearTrack;
+			productName = GearTrack;
+			productReference = GT0000000000000000000004 /* GearTrack.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		GT0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = GT0000000000000000000020 /* Build configuration list for PBXProject "GearTrack" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GT0000000000000000000002;
+			productRefGroup = GT0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				GT0000000000000000000010 /* GearTrack */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		GT0000000000000000000013 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A74D3F0F546C24E1AD1BFE96 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		GT0000000000000000000011 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				08AE4FB8B1EB02DE8DE127DC /* AppState.swift in Sources */,
+				04D29B480B46C1F5EEAD554F /* GearTrackApp.swift in Sources */,
+				0E5EB6FFEADB7949C5EA6048 /* GearCondition.swift in Sources */,
+				5FE7EB2F5DE5A969C473194E /* LockerLocation.swift in Sources */,
+				6ADA785FE87637A218C48F06 /* SportCategory.swift in Sources */,
+				1536A74AD4BA21CEEC5E3C37 /* SportsGear.swift in Sources */,
+				6C17DC9063CDEF412F648BA8 /* User.swift in Sources */,
+				5F4C84E43AFA900D7B5D8D3A /* BiometricService.swift in Sources */,
+				05288B1034113031DD5F6198 /* GearManagementService.swift in Sources */,
+				0969C43CD1FF2A38985ABE4D /* StorageService.swift in Sources */,
+				88E1F919B658DCFC3A269F0B /* AppColors.swift in Sources */,
+				0A8CAE7EE3CED870A5A9E1C8 /* AppConstants.swift in Sources */,
+				C2FCF58455F03A9A65277428 /* DateExtensions.swift in Sources */,
+				FD815EF8E0D58DADC680A97D /* AuthenticationViewModel.swift in Sources */,
+				CB5DA622B07A95842841E50E /* DashboardViewModel.swift in Sources */,
+				CB92BF3E63298054581283B6 /* GearViewModel.swift in Sources */,
+				5C0521BFE8F5DA72C5AFFEDD /* LockerViewModel.swift in Sources */,
+				2A2F49E63BF964710F8C2382 /* SearchViewModel.swift in Sources */,
+				5BFB398CFB132D931BC1290E /* BiometricLoginView.swift in Sources */,
+				50E25955F4AC83A5B505474C /* LoginView.swift in Sources */,
+				0529195B0B50AE0D265F79B4 /* BottomNavigationBar.swift in Sources */,
+				D65F48E021AA677995870329 /* ConditionBadge.swift in Sources */,
+				22D6400AC3D05386ADE55019 /* CustomButton.swift in Sources */,
+				5CA77A583500C919245BE44D /* CustomTextField.swift in Sources */,
+				972164C11B3A8AAE843993E4 /* EmptyStateView.swift in Sources */,
+				A6B55F21ED2D8656075D4B7F /* GearCard.swift in Sources */,
+				1E8057E4363F63F9D5F42C36 /* GearFormContent.swift in Sources */,
+				CA6781DB0966042B595272B9 /* GearThumbnailView.swift in Sources */,
+				548B81200ECCEB15AA185172 /* MainTabView.swift in Sources */,
+				DDD30F5D82F4CB722A44E15A /* DashboardView.swift in Sources */,
+				36AB5BDF48D7D9FE0C48EF94 /* GearStatisticsCard.swift in Sources */,
+				3112573F02628A7306056167 /* MaintenanceSummaryView.swift in Sources */,
+				A7C7420658A5898B32AC646D /* RecentGearView.swift in Sources */,
+				2A453CFB27AFCCDBAA9C718C /* AddGearView.swift in Sources */,
+				72C8706E4D963D9E416A4B73 /* EditGearView.swift in Sources */,
+				1F6A0509C3D360D1D011EECF /* GearDetailView.swift in Sources */,
+				71A415D53E8341A669F68CA2 /* GearListView.swift in Sources */,
+				14103CED7AC72668A073F7F2 /* GearRowView.swift in Sources */,
+				9EF50A6A7617E28699E7E233 /* LockerDetailView.swift in Sources */,
+				96EE18B25C8E9CB80FFC8775 /* LockerListView.swift in Sources */,
+				9037A97AE1716EE8F72CE4EA /* ProfileView.swift in Sources */,
+				773A78D477A6F3DBD5541976 /* SearchFilterView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		GT0000000000000000000022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		GT0000000000000000000023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		GT0000000000000000000024 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.geartrack.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		GT0000000000000000000025 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.geartrack.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		GT0000000000000000000020 /* Build configuration list for PBXProject "GearTrack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				GT0000000000000000000022 /* Debug */,
+				GT0000000000000000000023 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		GT0000000000000000000021 /* Build configuration list for PBXNativeTarget "GearTrack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				GT0000000000000000000024 /* Debug */,
+				GT0000000000000000000025 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = GT0000000000000000000001 /* Project object */;
+}
